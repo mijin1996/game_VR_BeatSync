@@ -1,22 +1,11 @@
 # 사업 검토 — VR BeatSync
 
-> 문서 세트: [목차](common_Index.md) · 기획: [컨셉](planner_Concept.md) · [시스템](planner_System.md) · [전투·개체](planner_Combat_Entity.md) · [레벨 디자인](designer_LevelDesign.md) · [밸런스](planner_Balance.md) · 사업·운영: **사업 검토** · [요구사항·로드맵](planner_Requirements.md) · [Business Model](planner_Monetization.md) · [서버·데이터](developer_Server_Data.md) · [리소스](designer_Resources.md) · [로그·지표](planner_Analytics.md) · [QA·출시](tester_Release.md) · [라이브 운영](operator_LiveOps.md) · [사업화·법무](owner_Legal.md) · [needFix](common_needFix.md)
 
-> **문서 정보**
 
-| 문서 번호 | 버전 | 상태 | 책임자 | 협업 | 최종 수정 | 관련 문서 |
-|---|---|---|---|---|---|---|
-| `D01-BIZ` | v1.1 | `Draft` | 대표 | 기획자 | 2026-11-23 | [컨셉](planner_Concept.md) · [Business Model](planner_Monetization.md) · [사업화·법무](owner_Legal.md) |
-
-**변경 이력**
-
-| 버전 | 날짜 | 변경 내용 | 사유 | 결정자 | 영향 범위 |
-|---|---|---|---|---|---|
-
----
+`D01-BIZ` · v1.1 · `Draft` · 대표
 
 ## 1. 목적
-이 게임을 **출시까지 만들 가치가 있는지** 판단하는 문서임. 사업계획서 · 정부지원사업 신청서의 원본으로도 씀. 숫자는 **목표 · 가정**임.
+출시 타당성과 사업 조건을 검토합니다. 사업계획서와 정부지원사업 신청서 작성에 활용합니다. 숫자는 **목표 · 가정**입니다.
 
 ## 2. 한 장 요약
 | 항목 | 내용 | 상태 |
@@ -35,7 +24,7 @@
 | VR 피트니스 리듬 | 구독 | 운동이 아니라 판정 손맛 · 랭크 |
 | 무료 VR 리듬 데모 | 무료 · 광고 없음 | 곡 추가가 쉬운 구조 (비트맵 JSON) |
 
-> 대표작과 **겉모습이 너무 비슷하면** 스토어 심사 · 저작권 분쟁 위험이 있음. 노트 · 칼 · 무대 디자인은 독자적으로 → [F-02](common_needFix.md#8-정할-것)
+> 대표작과 **겉모습이 너무 비슷하면** 스토어 심사 · 저작권 분쟁 위험이 있습니다. 노트 · 칼 · 무대 디자인은 독자적으로 → [F-02](common_needFix.md#8-정할-것)
 
 ## 4. 목표 지표 (KPI) — 가정
 | 지표 | 목표 (예시값) | 확인 방법 |
