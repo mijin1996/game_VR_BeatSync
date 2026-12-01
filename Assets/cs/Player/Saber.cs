@@ -4,15 +4,13 @@ public class Saber : MonoBehaviour{
     public LayerMask layer;
     [SerializeField] private HitZone _hitZone = new HitZone();
     [SerializeField] private float _minSwingSpeed = 0.5f;
-    Vector3 prevPos;
-
+    private Vector3 prevPos;
 
     void Update(){
-        RaycastHit hit;
         // 칼 손잡이(0m)부터 칼 끝까지 전체 길이로 레이를 쏨 (칼 오브젝트 위치 = 칼 가운데)
         Vector3 handPos = transform.position - transform.forward * (_hitZone.BladeLength * 0.5f);
 
-        if(Physics.Raycast(handPos, transform.forward, out hit, _hitZone.BladeLength, layer)){
+        if(Physics.Raycast(handPos, transform.forward, out RaycastHit hit, _hitZone.BladeLength, layer)){
             Vector3 v = transform.position - prevPos;
 
             // 칼을 대고만 있을 때(거의 안 움직임)는 판정하지 않음
@@ -33,13 +31,3 @@ public class Saber : MonoBehaviour{
         prevPos = transform.position;
     }
 }
-
-/*
-[📌📝MEMO]
-
-LayerMask :: 종류별로 맞히기 위함 = tag와 비슷
-forward : z방향
-up: y방향
-
-
-*/
